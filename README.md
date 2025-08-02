@@ -50,15 +50,15 @@ Este projeto demonstra a integração completa com a [API de Pagamento Bancário
    boss install
    ```
 
-3. Configure os dados de autenticação na aba de configurações, nos campos do sistema:
+3. Compile e execute o projeto!
+  
+4. Configure os dados de autenticação na aba de configurações, nos campos do sistema:
    ```env
    Ambiente=Produçao ou Homologação
    CNPJ da SH=xxxxxxxxxxxxx
    TOKEN da SH=seu_token
    Cnpj do cedente=xxxxxxxxxxxxx
    ```
-
-4. Compile e execute o projeto!
 
 ## 📸 Screenshots
 
